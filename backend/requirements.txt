@@ -1,0 +1,7 @@
+Django==5.2
+djangorestframework
+psycopg[binary]
+Pillow
+django-environ
+django-modeltranslation
+resend
